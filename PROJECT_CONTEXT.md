@@ -39,25 +39,25 @@ Placeholders (the complete list):
 
 ## Project
 
-- **Name:** {{PROJECT_NAME}}
-- **What it does (2 sentences):** {{PROJECT_DESCRIPTION}}
-- **Hosting type:** {{HOSTING_TYPE}}
-- **Repo URL:** {{REPO_URL}}
-- **Supabase project:** {{SUPABASE_PROJECT}}. The project ref, keys and passwords are never written in files; CI reads them from the GitHub Environment `production` (main only).
-- **Production URL:** {{PRODUCTION_URL}}
-- **Deploy path:** {{DEPLOY_PATH}}
+- **Name:** ERP Dashboard
+- **What it does (2 sentences):** Shows dev status from GitHub Projects boards, tracks customers, and records which apps each customer subscribes to.
+- **Hosting type:** Supabase-hosted
+- **Repo URL:** https://github.com/masterege96/erp-test
+- **Supabase project:** not created yet. The project ref, keys and passwords are never written in files; CI reads them from the GitHub Environment `production` (main only).
+- **Production URL:** not decided yet
+- **Deploy path:** Supabase GitHub integration
 
 ## Stack and pinned versions
 
 | Tool | Version | Pinned in |
 |------|---------|-----------|
-| Node | {{NODE_VERSION}} | `.nvmrc`, `package.json#engines` |
-| Package manager | npm {{NPM_VERSION}} | `package.json#packageManager` |
-| Supabase CLI | {{SUPABASE_CLI_VERSION}} | `package.json` devDependency / CI setup step |
-| Postgres image | {{POSTGRES_MAJOR}} | `supabase/config.toml` (`major_version`) |
-| Framework (e.g. Next.js) | {{FRAMEWORK_VERSIONS}} | lockfile |
-| Test runner | Vitest {{TEST_RUNNER_VERSION}} | lockfile |
-| Lint | {{LINT_VERSION}} | lockfile |
+| Node | 24.11.0 | `.nvmrc`, `package.json#engines` |
+| Package manager | npm 11.6.1 | `package.json#packageManager` |
+| Supabase CLI | 3.2.0 | `package.json` devDependency / CI setup step |
+| Postgres image | 17 | `supabase/config.toml` (`major_version`) |
+| Framework (e.g. Next.js) | Next.js 16.4.6, React 19.3.0, TypeScript 5.9.3 | lockfile |
+| Test runner | Vitest 5.1.1 | lockfile |
+| Lint | ESLint 9.39.5, eslint-config-next 16.4.6 | lockfile |
 
 Every version in `package.json` is exact (`.npmrc` has `save-exact=true` and `engine-strict=true`).
 
@@ -71,8 +71,8 @@ Every version in `package.json` is exact (`.npmrc` has `save-exact=true` and `en
 | Lint | `npm run lint` |
 | Unit/integration tests (only the files a change touches) | `bash scripts/db-lock.sh run -- npx vitest run <files>` |
 | End-to-end tests (only the files a change touches) | `bash scripts/db-lock.sh run -- npx playwright test <files>` |
-| CSP e2e tests (devops-cicd rule 6) | {{CSP_E2E_TESTS}} |
-| Proxy-bypass header tests (devops-cicd rule 6) | {{PROXY_BYPASS_E2E_TESTS}} |
+| CSP e2e tests (devops-cicd rule 6) | none yet (list them once they exist) |
+| Proxy-bypass header tests (devops-cicd rule 6) | none yet (list them once they exist) |
 | Build | `npm run build` |
 | Start local DB | `npx supabase start` |
 | Reset local DB from migrations | `bash scripts/db-lock.sh run -- npx supabase db reset` |
@@ -94,12 +94,12 @@ holds the lock. `bash scripts/db-lock.sh restart-stack` restarts the local stack
 
 ## Conventions
 
-- **Folder layout:** {{FOLDER_LAYOUT}}
-- **Naming (files, components, tables, columns):** {{NAMING}}
-- **API style (route handlers / server actions / edge functions):** {{API_STYLE}}
-- **Validation library:** {{VALIDATION_LIBRARY}}
-- **Error format returned by APIs:** {{ERROR_FORMAT}}
-- **Where an example of each lives:** {{EXAMPLE_FILES}}
+- **Folder layout:** not decided yet (fill in by hand before the first task)
+- **Naming (files, components, tables, columns):** not decided yet (fill in by hand before the first task)
+- **API style (route handlers / server actions / edge functions):** not decided yet (fill in by hand before the first task)
+- **Validation library:** not decided yet (fill in by hand before the first task)
+- **Error format returned by APIs:** not decided yet (fill in by hand before the first task)
+- **Where an example of each lives:** not decided yet (fill in by hand before the first task)
 
 ## Role paths
 
@@ -135,7 +135,7 @@ Every other row applies. **security** confirms the list in the first threat mode
 
 | Row | Reason it's N/A |
 |-----|-----------------|
-{{BASELINE_NA_ROWS}}
+| - | not decided yet: security lists the rows in the first threat model |
 
 ## Hard constraints
 

@@ -3,7 +3,7 @@
 # https://supabase.com/docs/guides/local-development/cli/config
 # A string used to distinguish different Supabase projects on the same host. Defaults to the
 # working directory name when running `supabase init`.
-project_id = "{{PROJECT_SLUG}}"
+project_id = "erp-dashboard"
 # Local ports: 25420-25429. Kept below Linux's ephemeral port range (32768-60999): a port inside it can already be
 # held by an outgoing connection on the CI runner, and `supabase start` then fails with "address already in use".
 

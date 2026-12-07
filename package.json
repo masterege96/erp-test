@@ -1,5 +1,5 @@
 {
-  "name": "{{PROJECT_SLUG}}",
+  "name": "erp-dashboard",
   "version": "0.1.0",
   "private": true,
   "engines": {
